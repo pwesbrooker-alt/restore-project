@@ -1,0 +1,427 @@
+/* ============================================================
+   THETFORD FOREST ARCHAEOLOGY — archaeology.css
+   Restored & modernised 2026
+   Design system: parchment palette, IM Fell English / Source Serif 4
+   Mobile-first: <main> is source-first, <nav> reordered left on desktop
+   via CSS Grid order property.
+============================================================ */
+
+/* ── GOOGLE FONTS ────────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..900;1,8..60,300..900&display=swap');
+
+/* ── DESIGN TOKENS ───────────────────────────────────────── */
+:root {
+  --ink:        #1a2012;
+  --parchment:  #f5f0e8;
+  --bone:       #e8e0cc;
+  --sage:       #4a5c3a;
+  --sage-light: #6b7f5a;
+  --rust:       #8b4a2a;
+  --muted:      #6b6455;
+  --rule:       #c8bfa8;
+
+  --font-display: 'IM Fell English', Georgia, serif;
+  --font-body:    'Source Serif 4', Georgia, serif;
+
+  /* Legacy variable aliases (used in inline styles across existing pages) */
+  --primary-green:  var(--sage);
+  --dark-green:     #004d26;
+  --light-green:    var(--rule);
+  --pale-gold:      #d4b87a;
+  --bg-light:       var(--bone);
+  --text-dark:      var(--ink);
+  --border-color:   var(--rule);
+}
+
+/* ── RESET ───────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+/* ── BASE ────────────────────────────────────────────────── */
+body {
+  background-color: var(--parchment);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: clamp(15px, 1.8vw, 17px);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--sage);
+  text-decoration-color: var(--sage-light);
+  text-underline-offset: 3px;
+  transition: color 0.2s;
+}
+a:hover, a:focus-visible { color: var(--rust); text-decoration-color: var(--rust); }
+:focus-visible { outline: 2px solid var(--rust); outline-offset: 3px; }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* ── STRATIGRAPHIC HEADER BAND ───────────────────────────── */
+body::before {
+  content: '';
+  display: block;
+  height: 8px;
+  background: linear-gradient(
+    to right,
+    #2e1f0e  0% 20%,
+    #5c3d1e 20% 40%,
+    #8b6340 40% 60%,
+    #b8975a 60% 80%,
+    #d4b87a 80% 100%
+  );
+}
+
+/* ── SITE HEADER ─────────────────────────────────────────── */
+.site-header {
+  background-color: var(--ink);
+  color: var(--bone);
+  padding: clamp(0.9rem, 2.5vw, 1.6rem) clamp(1rem, 4vw, 2rem);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+}
+
+.site-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 3.5vw, 1.9rem);
+  font-style: italic;
+  font-weight: normal;
+  letter-spacing: 0.02em;
+  color: var(--bone);
+}
+
+/* ── PAGE WRAPPER — MOBILE FIRST ────────────────────────── */
+/*
+  Source order: <main> first (content), <nav> second (sidebar).
+  On mobile: single column, content on top, nav below.
+  On desktop (≥768px): two columns, nav pulled LEFT via order: -1.
+*/
+.page-wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: clamp(1.2rem, 3vw, 2rem) clamp(1rem, 3vw, 1.5rem);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .page-wrapper {
+    grid-template-columns: 210px 1fr;
+    align-items: start;
+    gap: 2.5rem;
+  }
+  .sidebar-nav  { order: -1; } /* pulled left despite being source-second */
+  .main-content { order:  0; }
+}
+
+/* ── SIDEBAR NAV ─────────────────────────────────────────── */
+.sidebar-nav {
+  background-color: var(--bone);
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--sage);
+  padding: 1rem 1rem 1.2rem;
+  font-size: 0.84rem;
+}
+
+.sidebar-nav h3 {
+  font-family: var(--font-body);
+  font-size: 0.65rem;
+  font-weight: normal;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 1rem 0 0.4rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.sidebar-nav h3:first-child { margin-top: 0; }
+
+.nav-links {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 0.25rem;
+}
+
+.nav-links li { border-bottom: 1px solid rgba(200,191,168,0.5); }
+.nav-links li:last-child { border-bottom: none; }
+
+.nav-links a {
+  display: block;
+  padding: 0.3rem 0.25rem;
+  color: var(--ink);
+  text-decoration: none;
+  transition: color 0.15s, padding-left 0.15s;
+  font-size: 0.84rem;
+}
+
+.nav-links a:hover,
+.nav-links a:focus-visible {
+  color: var(--rust);
+  padding-left: 0.4rem;
+}
+
+/* Mobile: two-column nav grid so links are compact */
+@media (max-width: 767px) {
+  .nav-links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 0.75rem;
+  }
+  .nav-links li { border-bottom: none; }
+  .nav-links a  { padding: 0.25rem 0; }
+}
+
+.nav-metadata {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--rule);
+  font-size: 0.76rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.nav-metadata p { margin-bottom: 0.35rem; }
+.nav-metadata p:last-child { margin-bottom: 0; }
+.nav-metadata strong { color: var(--sage); }
+
+/* ── MAIN CONTENT ────────────────────────────────────────── */
+.main-content { min-width: 0; }
+
+.main-content h1 {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 3.5vw, 1.9rem);
+  font-weight: normal;
+  font-style: italic;
+  color: var(--ink);
+  margin-bottom: 0.9rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--rule);
+  line-height: 1.25;
+}
+
+.main-content h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 2.5vw, 1.2rem);
+  font-weight: normal;
+  font-style: italic;
+  color: var(--ink);
+  margin: 1.8rem 0 0.5rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--bone);
+  line-height: 1.3;
+}
+
+.main-content h3 {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: normal;
+  font-style: italic;
+  color: var(--sage);
+  margin: 1.2rem 0 0.4rem;
+}
+
+.main-content h4 {
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--muted);
+  margin: 1rem 0 0.4rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.main-content p { margin-bottom: 1rem; }
+.main-content p:last-child { margin-bottom: 0; }
+
+.main-content ul,
+.main-content ol {
+  padding-left: 1.4rem;
+  margin-bottom: 1rem;
+}
+
+.main-content li { margin-bottom: 0.3rem; line-height: 1.6; }
+
+/* Section blocks clear floats */
+.intro-block,
+.survey-details,
+.relaunch-notes,
+.finds-entry,
+.section-block,
+article { display: flow-root; }
+
+/* ── FIGURES / IMAGES ────────────────────────────────────── */
+.finds-figure,
+figure { margin-bottom: 1rem; display: flow-root; }
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid var(--rule);
+  filter: sepia(12%) contrast(1.04);
+}
+
+figcaption {
+  font-size: 0.77rem;
+  color: var(--muted);
+  font-style: italic;
+  margin-top: 0.3rem;
+  line-height: 1.4;
+}
+
+/* Float variants — only on screens wide enough */
+@media (min-width: 480px) {
+  .finds-figure--right,
+  figure[style*="float: right"],
+  figure[style*="float:right"],
+  .float-right {
+    float: right !important;
+    margin: 0 0 1rem 1.5rem !important;
+    max-width: 220px;
+  }
+  .finds-figure--left,
+  figure[style*="float: left"],
+  figure[style*="float:left"],
+  .float-left,
+  .left-image {
+    float: left !important;
+    margin: 0 1.5rem 1rem 0 !important;
+    max-width: 220px;
+  }
+  .right-image {
+    float: right;
+    margin: 0 0 1rem 1.5rem;
+    max-width: 220px;
+  }
+}
+
+/* On very small screens, cancel all floats */
+@media (max-width: 479px) {
+  figure[style*="float"],
+  .right-image,
+  .left-image,
+  .float-right,
+  .float-left { float: none !important; max-width: 100% !important; margin: 0 0 1rem 0 !important; }
+}
+
+/* ── DATA / SYNTHESIS BLOCKS ─────────────────────────────── */
+.data-block,
+.synthesis-block {
+  background-color: var(--bone);
+  border-left: 3px solid var(--sage);
+  padding: 0.9rem 1rem;
+  margin: 1.2rem 0;
+  font-size: 0.88rem;
+}
+
+.data-block ul,
+.synthesis-block ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.data-block li,
+.synthesis-block li { margin-bottom: 0.2rem; }
+
+/* ── EXPERT NOTES / BLOCKQUOTES ──────────────────────────── */
+.expert-note,
+blockquote.expert-note {
+  background-color: var(--bone);
+  border-left: 3px dashed var(--rule);
+  padding: 0.9rem 1rem;
+  margin: 1.2rem 0;
+  font-size: 0.88rem;
+}
+
+.expert-note blockquote,
+blockquote.expert-note p { font-style: italic; margin-bottom: 0.4rem; }
+.expert-note figcaption,
+blockquote.expert-note cite { text-align: right; display: block; }
+
+/* ── BLOG ENTRIES ────────────────────────────────────────── */
+.blog-entry { margin-bottom: 2rem; padding-bottom: 2rem; }
+
+.blog-entry h3 {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-style: italic;
+  font-weight: normal;
+  color: var(--ink);
+  margin-bottom: 0.6rem;
+}
+
+.entry-meta {
+  font-size: 0.78rem;
+  color: var(--muted);
+  font-style: italic;
+  margin-top: 0.6rem;
+  display: block;
+}
+
+.report-date {
+  font-size: 0.82rem;
+  color: var(--muted);
+  font-style: italic;
+}
+
+hr.entry-divider {
+  border: none;
+  border-top: 1px solid var(--rule);
+  margin: 2rem 0;
+}
+
+.location-heading {
+  font-size: 0.88rem;
+  color: var(--muted);
+  font-style: italic;
+  margin-bottom: 0.6rem;
+}
+
+/* ── BLOG FIGURE (inline within blog posts) ──────────────── */
+.blog-figure { margin-bottom: 1rem; }
+
+/* ── FINDS LISTS GRID ────────────────────────────────────── */
+.finds-lists {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.2rem;
+  margin: 1.2rem 0;
+}
+
+/* ── VISIT REPORT ────────────────────────────────────────── */
+.visit-report {
+  background-color: var(--bone);
+  border-left: 3px solid var(--sage);
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+/* ── FOOTER NAV (pagination) ─────────────────────────────── */
+footer .nav-links {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+footer .nav-links li { border: none; }
+
+footer .nav-links a {
+  display: inline-block;
+  padding: 0.45rem 1.2rem;
+  border: 1px solid var(--rule);
+  background: var(--bone);
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 0.88rem;
+  transition: background 0.2s, color 0.2s;
+}
+
+footer .nav-links a:hover,
+footer .nav-links a:focus-visible {
+  background: var(--sage);
+  color: var(--bone);
+  border-color: var(--sage);
+}

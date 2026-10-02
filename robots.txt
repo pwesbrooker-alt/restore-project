@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://thetford-forest-archaeology.netlify.app/sitemap.xml

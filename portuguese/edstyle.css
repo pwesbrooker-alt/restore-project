@@ -1,0 +1,146 @@
+/* --- Global Resets & Typography --- */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    background-color: #fff;
+}
+
+.container {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* --- Header Banner (Restoring the Red & Green theme) --- */
+.site-header {
+    background-color: #EE2C2C; /* Original Red */
+    padding: 10px 20px;
+}
+
+.header-banner h1 {
+    background-color: #008B45; /* Original Green */
+    color: #fff;
+    display: inline-block;
+    margin: 0;
+    padding: 10px 25px;
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+}
+
+/* --- Hero Image and Quotes Layout --- */
+.quotes-insights {
+    margin-top: 20px;
+}
+
+.hero-image-wrapper img {
+    width: 100%;
+    max-width: 315px;
+    height: auto;
+    float: right;
+    margin: 0 0 20px 20px;
+}
+
+.lead-quote {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #111;
+}
+
+.lead-quote-sub {
+    font-size: 1.2rem;
+    font-style: italic;
+    color: #444;
+}
+
+/* --- Press & Forum Quotes --- */
+.press-quote {
+    background-color: #f9f9f9;
+    border-left: 4px solid #008B45;
+    margin: 20px 0;
+    padding: 15px;
+}
+
+.press-quote blockquote {
+    margin: 0;
+    font-family: Verdana, Geneva, sans-serif; /* Your original 'verdan' class */
+    font-size: 0.95rem;
+}
+
+.press-quote figcaption {
+    font-size: 0.8rem;
+    color: #666;
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+/* --- Main Narrative & Sidebar Layout (The Two-Column Grid) --- */
+.content-layout {
+    display: grid;
+    grid-template-columns: 1fr; /* Default to 1 column on mobile */
+    gap: 30px;
+    margin-top: 30px;
+}
+
+/* Sidebar styling */
+.sidebar-card {
+    background-color: #f4f4f4;
+    border: 1px solid #ccc;
+    padding: 20px;
+}
+
+.sidebar-card h3 {
+    margin-top: 0;
+    color: #008B45;
+    border-bottom: 2px solid #EE2C2C;
+    padding-bottom: 5px;
+}
+
+/* --- Footer & Navigation Links --- */
+.site-footer {
+    background-color: #f0f0f0;
+    margin-top: 40px;
+    padding: 30px 20px;
+    border-top: 1px solid #e0e0e0;
+}
+
+.footer-nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.footer-nav a {
+    color: #008B45;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.85rem;
+}
+
+.footer-nav a:hover {
+    text-decoration: underline;
+    color: #EE2C2C;
+}
+
+.footer-disclaimer {
+    max-width: 800px;
+    margin: 30px auto 0 auto;
+    font-size: 0.85rem;
+    color: #555;
+    text-align: center;
+    border: 1px solid #ccc;
+    padding: 15px;
+    background-color: #fff;
+}
+
+/* --- Media Query for Desktop Screens --- */
+@media (min-width: 768px) {
+    .content-layout {
+        grid-template-columns: 2fr 1fr; /* Split into 2 columns on wide screens */
+    }
+}

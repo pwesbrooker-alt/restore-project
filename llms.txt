@@ -1,0 +1,12 @@
+# Thetford Forest Archaeology
+> An archival survey, landscape history, and lithics repository documenting prehistoric archaeology, regional material culture, and modern social history in East Anglia, UK.
+
+Thetford Forest Archaeology is a restored and modernised archive of a comprehensive landscape survey originally compiled in 2005/2006. It focuses on the mapping, surface collection, and analysis of late prehistoric British lithic assemblages, comparative regional metal-detecting records, and contemporary East Anglian social history.
+
+## Core Archives
+- [/archaeology/](/archaeology/): The primary hub and directory for the restored 2005/2006 archaeological landscape survey data.
+- [/immigration/](/immigration/): Social history archives and documentation regarding the Portuguese immigration to Thetford, Norfolk during the 2005/2006 period.
+- [/junwez/](/junwez/): The index and localized field records for regional metal-detecting surveys.
+
+## Methodology & Material Culture
+- [/lithics/](/lithics/): Typology, classification, and structural analysis of late prehistoric British flint tools and surface-collected debitage.
