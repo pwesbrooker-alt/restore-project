@@ -2,17 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://thetford-forest-archaeology.netlify.app/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>1.00</priority>
   </url>
   <url>
     <loc>https://thetford-forest-archaeology.netlify.app/archaeology/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.80</priority>
   </url>
   <url>
     <loc>https://thetford-forest-archaeology.netlify.app/archaeology/method.html</loc>
-    <lastmod>2026-06-16</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.70</priority>
   </url>
   <url>
@@ -22,19 +22,22 @@
   </url>
   <url>
     <loc>https://thetford-forest-archaeology.netlify.app/archaeology/manure.html</loc>
-    <lastmod>2026-06-16</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.70</priority>
   </url>
   <url>
     <loc>https://thetford-forest-archaeology.netlify.app/archaeology/lithic.html</loc>
+      <lastmod>2026-06-16</lastmod>
     <priority>0.70</priority>
   </url>
   <url>
     <loc>https://thetford-forest-archaeology.netlify.app/archaeology/links.html</loc>
+        <lastmod>2026-12-10</lastmod>
     <priority>0.70</priority>
   </url>
   <url>
     <loc>https://thetford-forest-archaeology.netlify.app/archaeology/kings.html</loc>
+      <lastmod>2026-06-16</lastmod>
     <priority>0.70</priority>
   </url>
   <url>
@@ -53,7 +56,7 @@
   </url>
   <url>
     <loc>https://thetford-forest-archaeology.netlify.app/archaeology/flakesin.html</loc>
-    <lastmod>2026-06-16</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.70</priority>
   </url>
   <url>
@@ -73,7 +76,7 @@
   </url>
   <url>
     <loc>https://thetford-forest-archaeology.netlify.app/archaeology/emw.html</loc>
-    <lastmod>2026-06-16</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.70</priority>
   </url>
   <url>
@@ -88,7 +91,7 @@
   </url>
   <url>
     <loc>https://thetford-forest-archaeology.netlify.app/archaeology/surveyor.html</loc>
-    <lastmod>2026-06-16</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.70</priority>
   </url>
   <url>
@@ -416,62 +419,62 @@
   </url>
   <url>
     <loc>https://thetford-forest-archaeology.netlify.app/portuguese/</loc>
-    <lastmod>2026-06-16</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.80</priority>
   </url>
   <url>
     <loc>https://thetford-forest-archaeology.netlify.app/portuguese/faq.html</loc>
-    <lastmod>2026-06-16</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.70</priority>
   </url>
   <url>
     <loc>https://thetford-forest-archaeology.netlify.app/portuguese/history.html</loc>
-    <lastmod>2026-06-16</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.70</priority>
   </url>
   <url>
     <loc>https://thetford-forest-archaeology.netlify.app/portuguese/intro.html</loc>
-    <lastmod>2026-06-16</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.70</priority>
   </url>
   <url>
     <loc>https://thetford-forest-archaeology.netlify.app/portuguese/meeting.html</loc>
-    <lastmod>2026-06-16</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.70</priority>
   </url>
   <url>
     <loc>https://thetford-forest-archaeology.netlify.app/portuguese/who.html</loc>
-    <lastmod>2026-06-16</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.70</priority>
   </url>
   <url>
     <loc>https://thetford-forest-archaeology.netlify.app/portuguese/labour.html</loc>
-    <lastmod>2026-06-16</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.70</priority>
   </url>
   <url>
     <loc>https://thetford-forest-archaeology.netlify.app/portuguese/links.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.70</priority>
   </url>
   <url>
     <loc>https://thetford-forest-archaeology.netlify.app/portuguese/compar9.html</loc>
-    <lastmod>2026-06-16</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.70</priority>
   </url>
   <url>
     <loc>https://thetford-forest-archaeology.netlify.app/portuguese/compar10.html</loc>
-    <lastmod>2026-06-16</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.70</priority>
   </url>
   <url>
     <loc>https://thetford-forest-archaeology.netlify.app/portuguese/compar11.html</loc>
-    <lastmod>2026-06-16</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.70</priority>
   </url>
   <url>
     <loc>https://thetford-forest-archaeology.netlify.app/portuguese/compar12.html</loc>
-    <lastmod>2026-06-16</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.70</priority>
   </url>
   <url>
